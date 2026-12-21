@@ -104,6 +104,12 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 .shotd summary{cursor:pointer;font-weight:800;min-height:48px;padding:10px 14px;background:var(--yellow)}
 .shotd summary .en-i{color:inherit}
 .shotd img{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
+.ways{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:10px 0}
+.way{border:2px solid var(--line);border-radius:12px;padding:12px 16px;background:#fff}
+.way.main{border-color:var(--teal)}
+.way h4{margin:0 0 6px;font-size:18px}
+.way.main h4{color:var(--teal)}
+.way ol{margin:0}
 </style>
 </head>
 <body>
@@ -162,7 +168,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
   <div data-out="p0"></div>
   <ol>
     <li>AI 寫好之後，把文案全部複製。</li>
-    <li>打開「記事本」貼上，另存新檔到桌面的 web 資料夾，檔名打 <code>copy.txt</code>。</li>
+    <li>在 VS Code 打開 web 資料夾，新增一個檔案 <code>copy.txt</code>，貼上文案，按 <kbd>Ctrl</kbd>+<kbd>S</kbd> 存檔。（用記事本也可以：貼上後另存新檔到桌面的 web 資料夾，檔名打 copy.txt。）</li>
     <li>之後每一步要填資料時，打開 copy.txt 複製貼上就可以。</li>
   </ol>
   <div class="tip"><b>文案要是真的。</b> AI 寫出來的內容如果有你沒做過的事，請刪掉或改掉。</div>
@@ -211,13 +217,23 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
     <div><div class="plabel" style="margin-top:0">網頁上的文字用什麼語言</div><div class="chips" data-chips="lang"></div></div>
   </div>
   <div data-out="p1"></div>
-  <h3>把程式碼存成網頁（第一次要做這四步）</h3>
-  <ol>
-        <li>打開「記事本」（或 VS Code），把 AI 給的程式碼全部貼上。</li>
-    <li>選「另存新檔」，存到桌面的 web 資料夾，檔名打 <code>index.html</code>。</li>
-    <li>用記事本的話，「存檔類型」選「所有檔案」，「編碼」選 UTF-8。</li>
-    <li>到資料夾裡對 index.html 點兩下，瀏覽器會打開你的網頁。</li>
-  </ol>
+  <h3>把程式碼存成網頁（兩種方法，選一種）</h3>
+  <div class="ways">
+    <div class="way main"><h4>方法一：用 VS Code（上課用這個）</h4>
+      <ol>
+        <li>打開 VS Code，點左上角「檔案 File」→「開啟資料夾 Open Folder」，選桌面的 <code>web</code> 資料夾。如果問你是否信任這個資料夾，按「是」。</li>
+        <li>在左邊的檔案列表，按「新增檔案 New File」的圖示（或在空白處按右鍵 →「新增檔案」），檔名打 <code>index.html</code>，按 <kbd>Enter</kbd>。</li>
+        <li>在右邊的空白編輯區按 <kbd>Ctrl</kbd>+<kbd>V</kbd>，把 AI 給的程式碼全部貼上，再按 <kbd>Ctrl</kbd>+<kbd>S</kbd> 存檔。</li>
+        <li>到桌面的 web 資料夾，對 index.html 點兩下，瀏覽器會打開你的網頁。有裝 Live Server 的話，也可以在 index.html 上按右鍵 →「Open with Live Server」。</li>
+      </ol></div>
+    <div class="way"><h4>方法二：用記事本</h4>
+      <ol>
+        <li>打開「記事本」，把 AI 給的程式碼全部貼上。</li>
+        <li>點「檔案」→「另存新檔」，位置選桌面的 <code>web</code> 資料夾。</li>
+        <li>檔名打 <code>index.html</code>，「存檔類型」選「所有檔案」，「編碼」選 UTF-8，按「存檔」。</li>
+        <li>到資料夾裡對 index.html 點兩下，瀏覽器會打開你的網頁。</li>
+      </ol></div>
+  </div>
   <div class="tip"><b>照片沒出現？</b> 檢查三件事：照片在桌面的 web 資料夾裡嗎？檔名和你填的完全一樣嗎？index.html 也在同一個 web 資料夾裡嗎？沒填檔名的話，頭像是色塊，這是正常的。</div>
   <label class="done-row"><input type="checkbox" data-done>我在瀏覽器看到自己的名字了</label>
 </section>
@@ -236,7 +252,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
   <div class="tip"><b>從這一步開始，指令的第一句是「加到剛才的網頁裡」。</b> 這句話讓 AI 把新區塊接在後面，並回傳包含所有區塊的完整檔案。</div>
   <h3>拿到程式碼之後（之後每一步都這樣做）</h3>
   <ol>
-    <li>打開 index.html，按 <kbd>Ctrl</kbd>+<kbd>A</kbd> 全選舊內容，貼上新的程式碼蓋掉。</li>
+    <li>在 VS Code 點左邊的 index.html 把它打開（用記事本的話：對 index.html 按右鍵 →「開啟檔案」→「記事本」），按 <kbd>Ctrl</kbd>+<kbd>A</kbd> 全選舊內容，貼上新的程式碼蓋掉。</li>
     <li>按 <kbd>Ctrl</kbd>+<kbd>S</kbd> 存檔。</li>
     <li>到瀏覽器按 <kbd>F5</kbd>。</li>
     <li>檢查：新區塊出現了嗎？前面做好的 Hero 還在嗎？</li>
