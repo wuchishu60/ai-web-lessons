@@ -97,6 +97,13 @@ td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
 .fix .copy{margin:0}
 footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font-size:15px}
 @media (max-width:600px){body{font-size:16px}section.card{padding:16px}h2{flex-wrap:wrap}h2 .mins{margin-left:52px}.top nav a{padding:0 9px}}
+.shot{margin:12px 0;border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{background:var(--yellow-soft);font-weight:800;padding:6px 14px}
+.shotd{border:2px solid var(--ink);border-radius:12px;margin:12px 0;background:#fff;overflow:hidden}
+.shotd summary{cursor:pointer;font-weight:800;min-height:48px;padding:10px 14px;background:var(--yellow)}
+.shotd summary .en-i{color:inherit}
+.shotd img{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
 </style>
 </head>
 <body>
@@ -125,6 +132,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
     <div>關於我、金句橫幅、照片牆（選做） <span class="en-i" lang="en">About, quote banner, photo wall (optional)</span> <small>步驟 5 <span class="en-i" lang="en">Step 5</span></small></div>
     <div>聯絡與頁尾 <span class="en-i" lang="en">Contact and footer</span> <small>步驟 7 <span class="en-i" lang="en">Step 7</span></small></div>
   </div>
+  <details class="shotd" open><summary>看圖：每個步驟做的是完成網頁的哪一段（點一下可以收起來） <span class="en-i" lang="en">Picture: which part of the finished page each step builds (click to hide)</span></summary><img src="../web/images/blocks-bi/overview.jpg" width="560" height="3104" loading="lazy" alt="樹哥作品集整頁截圖，每個區塊標上對應的步驟 Full-page screenshot with each block labeled by step"></details>
   <div class="tip"><b>想先看做完的樣子？ <span class="en-i" lang="en">Want to see a finished one first?</span></b> <a href="shuge-portfolio.html" target="_blank" rel="noopener">樹哥的作品集</a>就是用這些區塊做出來的。<span class="en" lang="en"><a href="shuge-portfolio.html" target="_blank" rel="noopener">Shu-Ge's portfolio</a> is built from these same blocks.</span></div>
   <h3>二、「指令」和「程式碼」不一樣<span class="en" lang="en">2. A prompt is not the same as code</span></h3>
   <div class="tw"><table>
@@ -191,6 +199,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 <section class="card" id="s2">
   <h2><span class="no">2</span><span>做第一個區塊：Hero 自我介紹<span class="en" lang="en">Build the first block: the Hero</span></span><span class="mins">20 分鐘 <span class="en-i" lang="en">20 min</span></span></h2>
   <p>Hero 是訪客打開網頁第一眼看到的地方：你是誰、做什麼。<span class="en" lang="en">The Hero is the first thing visitors see: who you are and what you do.</span></p>
+  <figure class="shot"><figcaption>這一步要做的是這一段：Hero 自我介紹（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Hero (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/hero.jpg" width="900" height="583" loading="lazy" alt="樹哥作品集的「Hero 自我介紹」區塊截圖 Screenshot of the Hero block"></figure>
   <div class="form">
     <div class="row2">
       <label>你的名字<span class="en" lang="en">Your name</span><input type="text" data-k="name" autocomplete="off" placeholder="王小明 / Alex Wang"></label>
@@ -216,6 +225,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 <section class="card" id="s3">
   <h2><span class="no">3</span><span>加第二個區塊：專案展示<span class="en" lang="en">Add the second block: Projects</span></span><span class="mins">15 分鐘 <span class="en-i" lang="en">15 min</span></span></h2>
   <p>放你做過的作品，建議三個或六個。這學期做過的練習、作業都可以。有網址的話寫在最後，卡片上的按鈕就能連過去。<span class="en" lang="en">Show things you have made. Three or six works best. Class exercises and homework from this term are fine. If a project has a link, add it at the end and the button on its card will open it.</span></p>
+  <figure class="shot"><figcaption>這一步要做的是這一段：專案展示（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Projects (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/projects.jpg" width="900" height="1156" loading="lazy" alt="樹哥作品集的「專案展示」區塊截圖 Screenshot of the Projects block"></figure>
   <div class="form">
     <div><div class="plabel" style="margin-top:0">卡片樣式<span class="en" lang="en">Card style</span></div><div class="chips" data-chips="pstyle"></div></div>
     <label>你的作品（一行一個，格式：名稱｜一句說明｜網址。網址可以不寫）<span class="en" lang="en">Your projects (one per line: name | one-line description | link. The link is optional)</span><textarea data-k="projs" rows="5" placeholder="個人名片網頁｜用 HTML 和 CSS 做的卡片
@@ -236,6 +246,7 @@ My Suno song page｜A page about my AI song｜https://example.com"></textarea></
 
 <section class="card" id="s4">
   <h2><span class="no">4</span><span>加第三個區塊：技能展示<span class="en" lang="en">Add the third block: Skills</span></span><span class="mins">10 分鐘 <span class="en-i" lang="en">10 min</span></span></h2>
+  <figure class="shot"><figcaption>這一步要做的是這一段：技能展示（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Skills (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/skills.jpg" width="900" height="457" loading="lazy" alt="樹哥作品集的「技能展示」區塊截圖 Screenshot of the Skills block"></figure>
   <div class="form">
     <div><div class="plabel" style="margin-top:0">展示方式<span class="en" lang="en">Display style</span></div><div class="chips" data-chips="sstyle"></div></div>
     <label>你會的技能（用逗號分開）<span class="en" lang="en">Your skills (separate with commas)</span><input type="text" data-k="skills" autocomplete="off" placeholder="HTML, CSS, JavaScript, Canva, Suno"></label>
@@ -249,6 +260,7 @@ My Suno song page｜A page about my AI song｜https://example.com"></textarea></
   <p>下面三個區塊會讓作品集更完整，<a href="shuge-portfolio.html" target="_blank" rel="noopener">樹哥的作品集</a>三個都有用到。每個區塊各有一個指令，想加哪個就複製哪個。時間不夠可以先跳到步驟 6。<span class="en" lang="en">These three blocks make a portfolio feel complete. <a href="shuge-portfolio.html" target="_blank" rel="noopener">Shu-Ge’s portfolio</a> uses all three. Each has its own prompt, so copy the ones you want. Short on time? Skip to step 6.</span></p>
 
   <h3>A. 關於我（照片＋介紹＋特色）<span class="en" lang="en">A. About me (photo + text + highlights)</span></h3>
+  <figure class="shot"><figcaption>這一步要做的是這一段：關於我（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: About me (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/about.jpg" width="900" height="995" loading="lazy" alt="樹哥作品集的「關於我」區塊截圖 Screenshot of the About me block"></figure>
   <div class="form">
     <div class="row2"><label>照片檔名（可不填）<span class="en" lang="en">Photo file name (optional)</span><input type="text" data-k="abf" autocomplete="off" placeholder="about.jpg"></label><label>這一段的標題<span class="en" lang="en">Heading for this block</span><input type="text" data-k="abh" autocomplete="off" placeholder="關於我 / About me"></label></div>
     <label>介紹文字（兩到四句）<span class="en" lang="en">Text (two to four sentences)</span><textarea data-k="abt" placeholder="用中文、英文或你自己的語言寫都可以。 Write in Chinese, English or your own language."></textarea></label>
@@ -260,12 +272,14 @@ Curious｜I like trying new tools"></textarea></label>
   <div data-out="p7"></div>
 
   <h3>B. 金句橫幅（一張橫的大照片＋一句話）<span class="en" lang="en">B. Quote banner (one wide photo + one sentence)</span></h3>
+  <figure class="shot"><figcaption>這一步要做的是這一段：金句橫幅（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Quote banner (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/banner.jpg" width="900" height="420" loading="lazy" alt="樹哥作品集的「金句橫幅」區塊截圖 Screenshot of the Quote banner block"></figure>
   <div class="form">
     <div class="row2"><label>照片檔名（橫的照片比較適合）<span class="en" lang="en">Photo file name (a wide photo works best)</span><input type="text" data-k="bnf" autocomplete="off" placeholder="banner.jpg"></label><label>你最想說的一句話<span class="en" lang="en">The one sentence you most want to say</span><input type="text" data-k="bnq" autocomplete="off" placeholder="先做出來，再慢慢變好。 / Build it first, then make it better."></label></div>
   </div>
   <div data-out="p8"></div>
 
   <h3>C. 照片牆（最多三張照片）<span class="en" lang="en">C. Photo wall (up to three photos)</span></h3>
+  <figure class="shot"><figcaption>這一步要做的是這一段：照片牆（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Photo wall (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/gallery.jpg" width="900" height="1028" loading="lazy" alt="樹哥作品集的「照片牆」區塊截圖 Screenshot of the Photo wall block"></figure>
   <div class="form">
     <div class="row2"><label>這一段的標題<span class="en" lang="en">Heading for this block</span><input type="text" data-k="gh" autocomplete="off" placeholder="生活照片 / Photos"></label><label>標題下面的一句說明（可不填）<span class="en" lang="en">One line under the heading (optional)</span><input type="text" data-k="gi" autocomplete="off" placeholder="課堂以外的我 / Me outside class"></label></div>
     <div class="row2"><label>照片 1 檔名<span class="en" lang="en">Photo 1 file name</span><input type="text" data-k="g1f" autocomplete="off" placeholder="photo1.jpg"></label><label>照片 1 說明<span class="en" lang="en">Photo 1 caption</span><input type="text" data-k="g1c" autocomplete="off" placeholder="社團成果發表 / Club showcase"></label></div>
@@ -279,6 +293,7 @@ Curious｜I like trying new tools"></textarea></label>
 <section class="card" id="s6">
   <h2><span class="no">6</span><span>加導航欄（放在最上面）<span class="en" lang="en">Add the navigation bar (at the very top)</span></span><span class="mins">10 分鐘 <span class="en-i" lang="en">10 min</span></span></h2>
   <p>導航欄是網頁最上面那一條選單。這一步不用填資料，直接複製指令。<span class="en" lang="en">The navigation bar is the menu at the top of the page. Nothing to fill in here. Just copy the prompt.</span></p>
+  <figure class="shot"><figcaption>這一步要做的是這一段：導航欄（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Navigation bar (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/nav.jpg" width="900" height="49" loading="lazy" alt="樹哥作品集的「導航欄」區塊截圖 Screenshot of the Navigation bar block"></figure>
   <div data-out="p4"></div>
   <div class="tip"><b>檢查方法： <span class="en-i" lang="en">How to check:</span></b> 點選單上的「作品」，網頁應該會滑到作品區塊。<span class="en" lang="en">Click "Projects" in the menu. The page should scroll to the Projects block.</span></div>
   <label class="done-row"><input type="checkbox" data-done>選單在最上面，點了會跳到對應的區塊 <span class="en-i" lang="en">The menu is at the top and its links jump to the right blocks</span></label>
@@ -286,6 +301,7 @@ Curious｜I like trying new tools"></textarea></label>
 
 <section class="card" id="s7">
   <h2><span class="no">7</span><span>加聯絡區塊和頁尾<span class="en" lang="en">Add the Contact block and footer</span></span><span class="mins">10 分鐘 <span class="en-i" lang="en">10 min</span></span></h2>
+  <figure class="shot"><figcaption>這一步要做的是這一段：聯絡與頁尾（範例是樹哥的作品集） <span class="en-i" lang="en">This step builds this part: Contact and footer (the example is Shu-Ge's portfolio)</span></figcaption><img src="../web/images/blocks-bi/contact.jpg" width="900" height="392" loading="lazy" alt="樹哥作品集的「聯絡與頁尾」區塊截圖 Screenshot of the Contact and footer block"></figure>
   <div class="form">
     <div class="row2">
       <label>聯絡用的 Email<span class="en" lang="en">Contact email</span><input type="text" data-k="email" autocomplete="off" inputmode="email" placeholder="yourname@gmail.com"></label>

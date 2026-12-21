@@ -97,6 +97,13 @@ td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
 .fix .copy{margin:0}
 footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font-size:15px}
 @media (max-width:600px){body{font-size:16px}section.card{padding:16px}h2{flex-wrap:wrap}h2 .mins{margin-left:52px}.top nav a{padding:0 9px}}
+.shot{margin:12px 0;border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:auto}
+.shot figcaption{background:var(--yellow-soft);font-weight:800;padding:6px 14px}
+.shotd{border:2px solid var(--ink);border-radius:12px;margin:12px 0;background:#fff;overflow:hidden}
+.shotd summary{cursor:pointer;font-weight:800;min-height:48px;padding:10px 14px;background:var(--yellow)}
+.shotd summary .en-i{color:inherit}
+.shotd img{display:block;width:100%;max-width:560px;height:auto;margin:0 auto}
 </style>
 </head>
 <body>
@@ -125,6 +132,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
     <div>關於我、金句橫幅、照片牆（選做） <small>步驟 5</small></div>
     <div>聯絡與頁尾 <small>步驟 7</small></div>
   </div>
+  <details class="shotd" open><summary>看圖：每個步驟做的是完成網頁的哪一段（點一下可以收起來）</summary><img src="images/blocks/overview.jpg" width="560" height="2261" loading="lazy" alt="樹哥作品集整頁截圖，每個區塊標上對應的步驟 Full-page screenshot with each block labeled by step"></details>
   <div class="tip"><b>想先看做完的樣子？</b> <a href="shuge-portfolio.html" target="_blank" rel="noopener">樹哥的作品集</a>就是用這些區塊做出來的。</div>
   <h3>二、「指令」和「程式碼」不一樣</h3>
   <div class="tw"><table>
@@ -191,6 +199,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 <section class="card" id="s2">
   <h2><span class="no">2</span><span>做第一個區塊：Hero 自我介紹</span><span class="mins">20 分鐘</span></h2>
   <p>Hero 是訪客打開網頁第一眼看到的地方：你是誰、做什麼。</p>
+  <figure class="shot"><figcaption>這一步要做的是這一段：Hero 自我介紹（範例是樹哥的作品集）</figcaption><img src="images/blocks/hero.jpg" width="900" height="390" loading="lazy" alt="樹哥作品集的「Hero 自我介紹」區塊截圖 Screenshot of the Hero block"></figure>
   <div class="form">
     <div class="row2">
       <label>你的名字<input type="text" data-k="name" autocomplete="off" placeholder="王小明"></label>
@@ -216,6 +225,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 <section class="card" id="s3">
   <h2><span class="no">3</span><span>加第二個區塊：專案展示</span><span class="mins">15 分鐘</span></h2>
   <p>放你做過的作品，建議三個或六個。這學期做過的練習、作業都可以。有網址的話寫在最後，卡片上的按鈕就能連過去。</p>
+  <figure class="shot"><figcaption>這一步要做的是這一段：專案展示（範例是樹哥的作品集）</figcaption><img src="images/blocks/projects.jpg" width="900" height="842" loading="lazy" alt="樹哥作品集的「專案展示」區塊截圖 Screenshot of the Projects block"></figure>
   <div class="form">
     <div><div class="plabel" style="margin-top:0">卡片樣式</div><div class="chips" data-chips="pstyle"></div></div>
     <label>你的作品（一行一個，格式：名稱｜一句說明｜網址。網址可以不寫）<textarea data-k="projs" rows="5" placeholder="個人名片網頁｜用 HTML 和 CSS 做的自我介紹卡片
@@ -236,6 +246,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 
 <section class="card" id="s4">
   <h2><span class="no">4</span><span>加第三個區塊：技能展示</span><span class="mins">10 分鐘</span></h2>
+  <figure class="shot"><figcaption>這一步要做的是這一段：技能展示（範例是樹哥的作品集）</figcaption><img src="images/blocks/skills.jpg" width="900" height="303" loading="lazy" alt="樹哥作品集的「技能展示」區塊截圖 Screenshot of the Skills block"></figure>
   <div class="form">
     <div><div class="plabel" style="margin-top:0">展示方式</div><div class="chips" data-chips="sstyle"></div></div>
     <label>你會的技能（用逗號分開）<input type="text" data-k="skills" autocomplete="off" placeholder="HTML, CSS, JavaScript, Canva, Suno"></label>
@@ -249,6 +260,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
   <p>下面三個區塊會讓作品集更完整，<a href="shuge-portfolio.html" target="_blank" rel="noopener">樹哥的作品集</a>三個都有用到。每個區塊各有一個指令，想加哪個就複製哪個。時間不夠可以先跳到步驟 6。</p>
 
   <h3>A. 關於我（照片＋介紹＋特色）</h3>
+  <figure class="shot"><figcaption>這一步要做的是這一段：關於我（範例是樹哥的作品集）</figcaption><img src="images/blocks/about.jpg" width="900" height="637" loading="lazy" alt="樹哥作品集的「關於我」區塊截圖 Screenshot of the About me block"></figure>
   <div class="form">
     <div class="row2"><label>照片檔名（可不填）<input type="text" data-k="abf" autocomplete="off" placeholder="about.jpg"></label><label>這一段的標題<input type="text" data-k="abh" autocomplete="off" placeholder="關於我"></label></div>
     <label>介紹文字（兩到四句）<textarea data-k="abt" placeholder="我喜歡把想法做成看得見的東西。這學期學了 HTML 和 CSS，最有成就感的是第一次把網頁放上網路。"></textarea></label>
@@ -260,12 +272,14 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
   <div data-out="p7"></div>
 
   <h3>B. 金句橫幅（一張橫的大照片＋一句話）</h3>
+  <figure class="shot"><figcaption>這一步要做的是這一段：金句橫幅（範例是樹哥的作品集）</figcaption><img src="images/blocks/banner.jpg" width="900" height="420" loading="lazy" alt="樹哥作品集的「金句橫幅」區塊截圖 Screenshot of the Quote banner block"></figure>
   <div class="form">
     <div class="row2"><label>照片檔名（橫的照片比較適合）<input type="text" data-k="bnf" autocomplete="off" placeholder="banner.jpg"></label><label>你最想說的一句話<input type="text" data-k="bnq" autocomplete="off" placeholder="先做出來，再慢慢變好。"></label></div>
   </div>
   <div data-out="p8"></div>
 
   <h3>C. 照片牆（最多三張照片）</h3>
+  <figure class="shot"><figcaption>這一步要做的是這一段：照片牆（範例是樹哥的作品集）</figcaption><img src="images/blocks/gallery.jpg" width="900" height="737" loading="lazy" alt="樹哥作品集的「照片牆」區塊截圖 Screenshot of the Photo wall block"></figure>
   <div class="form">
     <div class="row2"><label>這一段的標題<input type="text" data-k="gh" autocomplete="off" placeholder="生活照片"></label><label>標題下面的一句說明（可不填）<input type="text" data-k="gi" autocomplete="off" placeholder="課堂以外的我"></label></div>
     <div class="row2"><label>照片 1 檔名<input type="text" data-k="g1f" autocomplete="off" placeholder="photo1.jpg"></label><label>照片 1 說明<input type="text" data-k="g1c" autocomplete="off" placeholder="社團成果發表"></label></div>
@@ -279,6 +293,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 <section class="card" id="s6">
   <h2><span class="no">6</span><span>加導航欄（放在最上面）</span><span class="mins">10 分鐘</span></h2>
   <p>導航欄是網頁最上面那一條選單。這一步不用填資料，直接複製指令。</p>
+  <figure class="shot"><figcaption>這一步要做的是這一段：導航欄（範例是樹哥的作品集）</figcaption><img src="images/blocks/nav.jpg" width="900" height="49" loading="lazy" alt="樹哥作品集的「導航欄」區塊截圖 Screenshot of the Navigation bar block"></figure>
   <div data-out="p4"></div>
   <div class="tip"><b>檢查方法：</b> 點選單上的「作品」，網頁應該會滑到作品區塊。</div>
   <label class="done-row"><input type="checkbox" data-done>選單在最上面，點了會跳到對應的區塊</label>
@@ -286,6 +301,7 @@ footer{background:#1a1a2e;color:#c9cfdd;text-align:center;padding:22px 16px;font
 
 <section class="card" id="s7">
   <h2><span class="no">7</span><span>加聯絡區塊和頁尾</span><span class="mins">10 分鐘</span></h2>
+  <figure class="shot"><figcaption>這一步要做的是這一段：聯絡與頁尾（範例是樹哥的作品集）</figcaption><img src="images/blocks/contact.jpg" width="900" height="297" loading="lazy" alt="樹哥作品集的「聯絡與頁尾」區塊截圖 Screenshot of the Contact and footer block"></figure>
   <div class="form">
     <div class="row2">
       <label>聯絡用的 Email<input type="text" data-k="email" autocomplete="off" inputmode="email" placeholder="yourname@gmail.com"></label>
