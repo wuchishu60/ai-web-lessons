@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>課程作品 | 樹哥的作品集 | 樹哥學習天地</title>
+<meta name="description" content="樹哥（吳季樹）的五頁式作品集：課程作品。把一頁式作品集拆成五頁的教學範例。— 樹哥學習天地">
+<meta name="author" content="樹哥">
+<link rel="icon" href="../images/shuge/shuge-portrait.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<nav class="nav" aria-label="主選單 Main"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../images/shuge/shuge-portrait.jpg" alt="">樹哥</a>
+  <button class="burger" id="burger" type="button" aria-label="選單 Menu" aria-expanded="false">☰</button>
+  <ul class="menu" id="menu">
+    <li><a href="index.html">首頁</a></li>
+    <li><a href="about.html">關於我</a></li>
+    <li><a class="here" aria-current="page" href="works.html">課程作品</a></li>
+    <li><a href="media.html">影音專區</a></li>
+    <li><a href="contact.html">聯絡我</a></li>
+    <li><a class="lang on" href="../../web/shuge-five-pages/works.html" lang="zh-Hant">中文</a></li>
+    <li><a class="lang" href="../../web_en/shuge-five-pages/works.html">中英 EN</a></li>
+  </ul>
+</div></nav>
+
+<main>
+<section id="work"><div class="wrap">
+  <p class="kicker">課程作品</p>
+  <h2>我做的教材，全部免費開放</h2>
+  <p class="intro">每一套都可以直接在瀏覽器打開，手機也能看。</p>
+  <div class="grid">
+    <article class="pcard"><div class="pic" style="background:linear-gradient(135deg,#667eea,#764ba2)">🎨</div><div class="body">
+      <h3>CSS 課程 36 講</h3>
+      <p>左邊寫程式、右邊看結果，一頁只加一件事。每一講都有投影片和完成的範例檔。</p>
+      <div class="tags"><span>CSS</span><span>投影片</span><span>中英對照</span></div>
+      <a class="go" href="https://wuchishu60.github.io/css-course/" target="_blank" rel="noopener">打開課程</a></div></article>
+    <article class="pcard"><div class="pic" style="background:linear-gradient(135deg,#f9d423,#ff6b35)">⚡</div><div class="body">
+      <h3>JavaScript 基礎課程</h3>
+      <p>每一課都有教學影片、可以直接修改並執行的練習區和小測驗，最後做出一個計數器。</p>
+      <div class="tags"><span>JavaScript</span><span>影片</span><span>線上練習</span></div>
+      <a class="go" href="https://wuchishu60.github.io/js-course/" target="_blank" rel="noopener">打開課程</a></div></article>
+    <article class="pcard"><div class="pic" style="background:linear-gradient(135deg,#1a1a2e,#3a6ea5)">🐙</div><div class="body">
+      <h3>GitHub 新手教學</h3>
+      <p>六個單元的配音動畫，教學生把自己的網頁放上網路，變成一個可以分享的網址。</p>
+      <div class="tags"><span>GitHub Pages</span><span>教學動畫</span><span>中文與英文</span></div>
+      <a class="go" href="https://wuchishu60.github.io/github-guide/" target="_blank" rel="noopener">打開教學</a></div></article>
+    <article class="pcard"><div class="pic" style="background:linear-gradient(135deg,#11998e,#38ef7d)">🧩</div><div class="body">
+      <h3>作品集實作課</h3>
+      <p>學生填入自己的名字和作品，指令自動產生，用 AI 一段一段做出自己的作品集。</p>
+      <div class="tags"><span>AI 指令</span><span>HTML</span><span>CSS</span></div>
+      <a class="go" href="../portfolio-lesson.html">打開課程</a></div></article>
+    <article class="pcard"><div class="pic" style="background:linear-gradient(135deg,#f093fb,#f5576c)">📚</div><div class="body">
+      <h3>作品集設計指令庫</h3>
+      <p>23 種作品集區塊的設計指令，從 Hero 到多頁網站，複製就能貼給 AI 使用。</p>
+      <div class="tags"><span>指令庫</span><span>懶人包</span></div>
+      <a class="go" href="../portfolio-design-prompts.html">打開指令庫</a></div></article>
+    <article class="pcard"><div class="pic" style="background:linear-gradient(135deg,#4facfe,#00f2fe)">🕹️</div><div class="body">
+      <h3>JavaScript 實戰專案</h3>
+      <p>數位時鐘、待辦清單、天氣查詢等 18 個附完整程式碼的專案，分入門、中級、進階三級。</p>
+      <div class="tags"><span>JavaScript</span><span>完整程式碼</span><span>API</span></div>
+      <a class="go" href="../js-projects-learning.html">打開專案</a></div></article>
+  </div>
+</div></section>
+</main>
+
+<footer>© 2026 吳季樹（樹哥）· 樹哥學習天地 · <a href="#top">回到最上面</a></footer>
+<script>
+(function(){var b=document.getElementById('burger'),m=document.getElementById('menu');
+function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'}
+b.addEventListener('click',function(){set(!m.classList.contains('open'))});
+m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
+</script>
+</body>
+</html>

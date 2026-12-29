@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>樹哥的作品集 | 樹哥學習天地</title>
+<meta name="description" content="樹哥（吳季樹）的五頁式作品集：首頁。把一頁式作品集拆成五頁的教學範例。— 樹哥學習天地">
+<meta name="author" content="樹哥">
+<link rel="icon" href="../images/shuge/shuge-portrait.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<nav class="nav" aria-label="主選單 Main"><div class="wrap">
+  <a class="logo" href="index.html"><img src="../images/shuge/shuge-portrait.jpg" alt="">樹哥</a>
+  <button class="burger" id="burger" type="button" aria-label="選單 Menu" aria-expanded="false">☰</button>
+  <ul class="menu" id="menu">
+    <li><a class="here" aria-current="page" href="index.html">首頁</a></li>
+    <li><a href="about.html">關於我</a></li>
+    <li><a href="works.html">課程作品</a></li>
+    <li><a href="media.html">影音專區</a></li>
+    <li><a href="contact.html">聯絡我</a></li>
+    <li><a class="lang on" href="../../web/shuge-five-pages/index.html" lang="zh-Hant">中文</a></li>
+    <li><a class="lang" href="../../web_en/shuge-five-pages/index.html">中英 EN</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-text">
+    <span class="badge">🎄 歡迎來到樹哥的作品集</span>
+    <h1>Hi, 我是<em>樹哥</em></h1>
+    
+    <p class="sub">把網頁設計教到每個人都做得出來</p>
+    <p class="lead">我是吳季樹，在僑光科技大學教網頁設計。我把 HTML、CSS、JavaScript 和 AI 工具做成一步一步的教材，中文和英文對照，讓本地生和外籍生都能照著做出自己的網頁。</p>
+    <div class="btns">
+      <a class="btn dark" href="works.html">看課程作品</a>
+      <a class="btn line" href="contact.html">聯絡我</a>
+    </div>
+  </div>
+  <div class="hero-photo"><img src="../images/shuge/shuge-portrait.jpg" width="1000" height="800" alt="樹哥的形象照：戴眼鏡、穿深藍色西裝外套 Portrait of Shu-Ge in glasses and a navy blazer"></div>
+</div></header>
+
+<div class="stats" aria-label="課程數量 Course numbers"><div class="wrap">
+  <div><b>31</b>HTML 課程</div>
+  <div><b>36</b>CSS 課程</div>
+  <div><b>6</b>JavaScript 課程</div>
+  <div><b>100+</b>JS 專案練習指令</div>
+</div></div>
+
+<section id="entries"><div class="wrap">
+  <p class="kicker">網站導覽</p>
+  <h2>想先看哪一頁？</h2>
+  <div class="entries">
+    <a class="entry" href="about.html"><span class="ico" aria-hidden="true">🙋</span><b>關於我</b><span class="d">我的教學理念和會的技能</span><span class="more">認識樹哥 →</span></a>
+    <a class="entry" href="works.html"><span class="ico" aria-hidden="true">📚</span><b>課程作品</b><span class="d">六套免費開放的教材</span><span class="more">看教材 →</span></a>
+    <a class="entry" href="media.html"><span class="ico" aria-hidden="true">🎬</span><b>影音專區</b><span class="d">影片、音樂和 AI 創作</span><span class="more">看影音 →</span></a>
+    <a class="entry" href="contact.html"><span class="ico" aria-hidden="true">✉️</span><b>聯絡我</b><span class="d">歡迎老師和同學交流</span><span class="more">找到我 →</span></a>
+  </div>
+</div></section>
+
+<footer>© 2026 吳季樹（樹哥）· 樹哥學習天地 · <a href="#top">回到最上面</a></footer>
+<script>
+(function(){var b=document.getElementById('burger'),m=document.getElementById('menu');
+function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'}
+b.addEventListener('click',function(){set(!m.classList.contains('open'))});
+m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
+</script>
+</body>
+</html>
